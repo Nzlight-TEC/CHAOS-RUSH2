@@ -1,0 +1,11 @@
+Correção na duração dos efeitos visuais da passiva do Alquimista, para que terminem antes do término da animação de ataque. Antes, os efeitos duravam mais que a animação, o que causava um visual estranho. Agora, os efeitos terminam em torno de 700ms, enquanto a animação de ataque dura cerca de 600ms.
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+# Your branch is up to date with 'origin/main'.
+#
+# Changes to be committed:
+#	modified:   js/systems/PassiveSystem/PassiveAlquimista.js
+#	modified:   js/systems/WeaponSystem.js
+#
